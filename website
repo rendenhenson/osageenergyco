@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osage Energy Co. | Investor Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #d69327;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    .section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section h2 {
+      color: #d69327;
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .cta {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .cta a {
+      background: #d69327;
+      color: white;
+      padding: 14px 28px;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    .cta a:hover {
+      background: #b77c1f;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Osage Energy Co.</h1>
+    <p>Multi-Basin Oil & Gas Development | Private Investment Opportunities</p>
+  </header>
+
+  <section class="section">
+    <h2>Investment Overview</h2>
+    <p>
+      Osage Energy Co. is a multi-basin oil & gas development firm focused on Oklahoma, Wyoming, New Mexico, Colorado, Texas, and long-horizon Arctic expansion. We structure investment offerings through Working Interest (WI), royalty partnerships, private equity collaboration, and long-cycle strategic development. Our mission is to build a sustainable, culturally respectful, and economically strong energy company with long-term investor value.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>Why Invest With Us?</h2>
+    <ul>
+      <li>Access to high-quality oil & gas acreage across top U.S. basins</li>
+      <li>Tax-advantaged investment structures (IDC, depletion)</li>
+      <li>Strong multi-decade development plan</li>
+      <li>Partnership opportunities with the Osage Nation</li>
+      <li>Long-term strategic expansion into Alaska and Greenland</li>
+      <li>Professional engineering, geological, and regulatory oversight</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Offering Structure</h2>
+    <p>
+      Osage Energy Co. raises capital through:
+    </p>
+    <ul>
+      <li>Regulation D 506(c) private placements</li>
+      <li>Working Interest (WI) ownership</li>
+      <li>Joint Venture & DrillCo partnerships</li>
+      <li>Institutional and accredited private investor placements</li>
+      <li>Royalty/ORRI-backed structures</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Request Investor Materials</h2>
+    <p>
+      Accredited investors may request our full pitch deck, PPM, subscription documents, and basin-level analysis. Osage Energy Co. maintains a secure data room for qualified investors.
+    </p>
+    <div class="cta">
+      <a href="mailto:OsageEnergyCo@gmail.com">Request Access</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> OsageEnergyCo@gmail.com</p>
+    <p><strong>Phone:</strong> (573) 745-1852</p>
+    <p><strong>Headquarters:</strong> Lake Ozark, Missouri</p>
+  </section>
+
+  <footer>
+    Osage Energy Co. — Honoring Innovation and Heritage
+  </footer>
+</body>
+</html>
